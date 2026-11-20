@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f8f1;
+    color: #333;
+}
+
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+
+h1 {
+    text-align: center;
+    color: #287c42;
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+h2 {
+    color: #287c42;
+    margin-bottom: 20px;
+}
+
+
+.form-container,
+.shop-container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbdcc9;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #32834b;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #32834b;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #246638;
+}
+
+
+#vegList {
+    margin-bottom: 20px;
+}
+
+
+.product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background-color: #f7fbf5;
+    border: 1px solid #dce8dc;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+
+.veg-info {
+    flex: 1;
+    min-width: 120px;
+}
+
+.product h3 {
+    color: #287c42;
+    margin-bottom: 5px;
+}
+
+.product p {
+    color: #555;
+    margin-bottom: 3px;
+}
+
+
+.product input {
+    width: 120px;
+    margin: 0;
+}
+
+
+.product .delete-btn {
+    background-color: #dc5555;
+}
+
+.product .delete-btn:hover {
+    background-color: #bd3838;
+}
+
+
+@media (max-width: 600px) {
+    .product {
+        flex-wrap: wrap;
+    }
+
+    .veg-info {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .product input {
+        flex: 1;
+        min-width: 100px;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .form-container,
+    .shop-container {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}

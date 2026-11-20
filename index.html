@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veg Shop</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🥬 VEG SHOP</h1>
+
+
+        <div class="form-container">
+
+            <h2>Add New Vegetable</h2>
+
+            <form id="vegForm">
+
+                <input type="text" id="vegName" placeholder="Vegetable Name" required>
+
+                <input type="number" id="vegPrice" placeholder="Price per KG (₹)" min="1" required>
+
+                <input type="number" id="vegQuantity" placeholder="Quantity (KG)" min="1" required>
+
+                <button type="submit">ADD TO SHOP</button>
+
+            </form>
+
+        </div>
+
+
+        <div class="shop-container">
+
+            <h2>Available Vegetables</h2>
+
+            <div id="vegList">
+
+
+
+            </div>
+
+            <h2>Total Products: <span id="total">0</span></h2>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
